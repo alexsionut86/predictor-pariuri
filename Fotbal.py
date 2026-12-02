@@ -12,10 +12,10 @@ def preia_toate_meciurile_lumii():
     API_KEY = "2429b4002790df20061f98437e5c97b2"
     
     ligi_configurate = [
-        {"id": "soccer_germany_bundesliga", "nume": "Bundesliga - Germany"},
-        {"id": "soccer_spain_la_liga", "nume": "La Liga - Spain"},
-        {"id": "soccer_italy_serie_a", "nume": "Serie A - Italy"},
-        {"id": "soccer_epl", "nume": "EPL"},
+        {"id": "soccer_france_coupe_de_france", "nume": "Coupe de France"},
+        {"id": "soccer_fa_cup", "nume": "FA Cup"},
+        {"id": "soccer_germany_dfb_pokal", "nume": "DFB-Pokal"},
+        {"id": "soccer_spain_copa_del_rey", "nume": "Copa del Rey"},
     ]
     
     lista_meciuri = []
